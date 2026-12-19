@@ -1,0 +1,28 @@
+TASKNOVA PRE-LAUNCH CHECKLIST
+=============================
+
+[ ] Review site on desktop and mobile
+[ ] Replace placeholder/preview statements only when features genuinely exist
+[ ] Verify business and domain name availability
+[ ] Add real support and privacy contact details
+[ ] Finalise privacy notice and terms with qualified review
+[ ] Establish age and eligibility rules
+[ ] Configure and test the included Supabase Auth account system
+[ ] Add profile and listing moderation
+[ ] Add reporting, block, complaints and dispute process
+[ ] Build customer enquiry and order workflow
+[ ] Integrate payments server-side; test in provider sandbox first
+[ ] Confirm payment provider eligibility and country coverage
+[ ] Define fees, refunds, cancellations and payout schedule
+[ ] Add backups, monitoring, rate limits and abuse protection
+[ ] Test keyboard navigation, contrast and screen-reader labels
+[ ] Obtain permission for all portfolio images and testimonials
+[ ] Confirm customer support can respond before advertising
+[ ] Ask an eligible adult to review hosting, business and ad accounts
+[ ] Review all TASKNOVA CERTIFY course lessons and assessments with subject-matter reviewers
+[ ] Keep lesson progress sync separate from trusted assessment scoring; implement server-side assessment scoring before certificate launch
+[ ] Implement server-confirmed $20 USD certificate payment only after a learner passes
+[ ] Create secure unique certificate IDs and a working public verification endpoint
+[ ] Clearly identify credentials as TASKNOVA Certificates of Completion unless formal accreditation is obtained
+[ ] Publish certificate eligibility, assessment, refund, privacy and support policies
+[ ] Start with organic promotion; use paid ads only after validation

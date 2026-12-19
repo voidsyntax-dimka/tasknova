@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Learn for free with TASKNOVA CERTIFY. Complete practical starter courses and pass an assessment to become eligible for a $20 USD certificate of completion.">
+  <title>TASKNOVA CERTIFY — Learn free. Prove your skills.</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="certify.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script>
+  <script src="supabase-client.js" defer></script>
+  <script src="certify.js" defer></script>
+</head>
+<body class="certify-body" id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement"><span class="announcement-dot"></span> TASKNOVA CERTIFY · FREE LEARNING, ASSESSMENT-BASED CERTIFICATES <a href="index.html">Back to TASKNOVA <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="TASKNOVA home"><span class="brand-mark">T</span><span>TASK<span class="brand-light">NOVA</span><small>SKILLS CREATE OPPORTUNITIES</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="certify-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="certify-nav" aria-label="Main navigation">
+        <a href="#courses">Free courses</a>
+        <a href="#how-certify-works">How it works</a>
+        <a href="verify.html">Verify a certificate</a>
+        <a href="account.html">My account</a>
+      </nav>
+      <div class="nav-actions"><a class="button button-quiet" href="index.html">Marketplace</a><a class="button button-primary button-small" href="#courses">Start learning <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cert-hero">
+      <div class="container cert-hero-grid">
+        <div>
+          <div class="eyebrow"><span class="cert-hero-mark">✳</span> TASKNOVA / LEARNING & CREDENTIALS</div>
+          <h1>Learn for free.<br><span class="gradient-text">Prove what you know.</span></h1>
+          <p class="cert-hero-lede">Build practical knowledge with free starter courses. Complete every lesson, pass the final assessment, and become eligible to purchase a TASKNOVA Certificate of Completion.</p>
+          <div class="cert-hero-actions"><a class="button button-primary" href="#courses">Explore free courses <span>↗</span></a><a class="button button-outline" href="#how-certify-works">How certificates work</a></div>
+          <p class="cert-hero-note"><span>✓</span> Course access is free <span>✓</span> No subscription <span>✓</span> Learn at your pace</p>
+        </div>
+        <aside class="cert-price-card" aria-label="Certificate pricing">
+          <div class="cert-price-orbit"></div>
+          <div class="cert-price-kicker">WHEN YOU PASS</div>
+          <div class="cert-price">$20<span>USD</span></div>
+          <h2>Certificate of Completion</h2>
+          <p>One-time proposed issuance price per course certificate. Learning and assessments remain free.</p>
+          <div class="cert-price-line"></div>
+          <ul><li>Named learner credential</li><li>Course and assessment result</li><li>Unique certificate ID</li><li>Public verification page</li></ul>
+          <small>Payment and certificate issuance are not active in this preview.</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cert-stats-strip" aria-label="Course model">
+      <div class="container cert-stats-grid">
+        <div><b>FREE</b><span>Course access</span></div>
+        <div><b>6</b><span>Starter course paths</span></div>
+        <div><b>80%</b><span>Assessment pass mark</span></div>
+        <div><b>$20</b><span>USD per certificate</span></div>
+      </div>
+    </section>
+
+    <section class="section cert-courses-section" id="courses">
+      <div class="container">
+        <div class="section-heading heading-row"><div><div class="eyebrow">01 / CHOOSE YOUR LEARNING PATH</div><h2>Start with a skill.<br><span class="gradient-text">Keep building.</span></h2></div><p class="section-intro">All courses are free to access. Work through the starter lessons and take the assessment when you're ready. Your progress is saved on this device. Sign in to sync lesson completion across devices.</p></div>
+        <div class="cert-course-tools"><label class="cert-search"><span aria-hidden="true">⌕</span><input id="course-search" type="search" placeholder="Search courses or skills" aria-label="Search courses"></label><p id="course-count" class="cert-course-count">6 learning paths</p></div>
+        <div class="cert-course-grid" id="course-grid" aria-live="polite"></div>
+        <div class="cert-no-results" id="course-empty" hidden>No courses match that search. Try another topic.</div>
+        <div class="cert-local-note"><span>ⓘ</span> <span id="cert-sync-status">Checking account sync…</span> <a href="account.html">Sign in or create an account</a>. Cloud lesson progress is a convenience feature, not proof of assessment completion.</div>
+      </div>
+    </section>
+
+    <section class="cert-workspace-section" id="learning-workspace" hidden>
+      <div class="container">
+        <div class="cert-workspace-top"><div><div class="eyebrow">02 / YOUR LEARNING SPACE</div><h2 id="workspace-title">Course workspace</h2><p id="workspace-subtitle">Work through each lesson at your own pace.</p></div><button class="button button-outline" id="close-course" type="button">← All courses</button></div>
+        <div class="cert-workspace-grid">
+          <aside class="cert-lesson-panel">
+            <div class="cert-progress-head"><span>YOUR PROGRESS</span><b id="progress-label">0%</b></div>
+            <div class="cert-progress-track"><span id="progress-bar"></span></div>
+            <p id="lesson-count-label">0 of 3 lessons complete</p>
+            <div class="cert-lesson-list" id="lesson-list" aria-label="Course lessons"></div>
+            <div class="cert-assessment-lock" id="assessment-lock"><span>◈</span><div><b>Final assessment</b><small>Complete all lessons to unlock</small></div></div>
+          </aside>
+          <article class="cert-lesson-content" id="lesson-content" aria-live="polite">
+            <div class="lesson-content-kicker">WELCOME TO YOUR COURSE</div>
+            <h3>Select a lesson to begin</h3>
+            <p>Your lesson content will appear here.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cert-how-section" id="how-certify-works">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow">03 / A CLEAR, FAIR PROCESS</div><h2>Learn first.<br><span class="gradient-text">Earn the credential.</span></h2></div><p class="section-intro">The certificate fee is separate from learning. Paying alone does not qualify anyone for a certificate.</p></div>
+        <div class="cert-process-grid">
+          <article><span class="cert-step-no">01</span><div class="cert-step-icon">⌕</div><h3>Choose a free course</h3><p>Pick a topic and access the lessons without a course fee or subscription.</p></article>
+          <article><span class="cert-step-no">02</span><div class="cert-step-icon">▤</div><h3>Complete the lessons</h3><p>Study each module and mark it complete. Your preview progress stays on this device.</p></article>
+          <article><span class="cert-step-no">03</span><div class="cert-step-icon">✓</div><h3>Pass the assessment</h3><p>Answer the course questions and achieve at least 80% to become eligible.</p></article>
+          <article><span class="cert-step-no">04</span><div class="cert-step-icon">✳</div><h3>Request your certificate</h3><p>When live, pay the $20 USD issuance fee after passing. A verified credential can then be issued.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cert-standards-section">
+      <div class="container cert-standards-grid">
+        <div><div class="eyebrow">CREDENTIAL TRANSPARENCY</div><h2>A certificate should<br><span class="gradient-text">mean something.</span></h2></div>
+        <div class="cert-standards-copy"><p>TASKNOVA CERTIFY certificates are planned as <strong>Certificates of Completion issued by TASKNOVA</strong>. They are not currently accredited qualifications, academic degrees, professional licences, or government certifications.</p><p>Before paid issuance launches, TASKNOVA must publish the course syllabus, assessment rules, issuer details, refund terms and a working verification system. Every credential should be earned through learning and assessment—not purchased as a shortcut.</p><a class="text-link" href="verify.html">See how certificate verification will work <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section cert-faq-section">
+      <div class="container faq-grid"><div><div class="eyebrow">04 / CERTIFY FAQ</div><h2>Good to<br><span class="gradient-text">know.</span></h2><p class="section-intro">Clear answers about the free courses and proposed certificate fee.</p></div>
+        <div class="faq-list">
+          <details><summary>Are the courses really free? <span>+</span></summary><p>Yes. The course lessons and assessments are free in the planned model. The proposed $20 USD fee applies only if a learner passes and chooses to request a certificate.</p></details>
+          <details><summary>Can I buy a certificate without taking the course? <span>+</span></summary><p>No. A learner must complete the required course lessons and pass the assessment. Payment alone will never qualify someone for a certificate.</p></details>
+          <details><summary>Are TASKNOVA certificates accredited? <span>+</span></summary><p>Not at this stage. They are planned as TASKNOVA Certificates of Completion. We will not describe them as accredited unless an authorised accrediting body formally recognises them.</p></details>
+          <details><summary>Can employers verify a certificate? <span>+</span></summary><p>A public verification service is planned. It will only confirm credentials issued through the live system. Verification is not active in this preview.</p></details>
+          <details><summary>Does the $20 price include taxes or payment fees? <span>+</span></summary><p>The proposed displayed price is $20 USD per certificate. Any required taxes, currency conversion or payment-provider fees must be disclosed before checkout is activated.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="index.html"><span class="brand-mark">T</span><span>TASK<span class="brand-light">NOVA</span><small>SKILLS CREATE OPPORTUNITIES</small></span></a><p>Learn freely. Demonstrate your skills.<br>Earn credentials through achievement.</p><div class="footer-links"><a href="index.html">Marketplace</a><a href="#courses">Free courses</a><a href="verify.html">Verify certificate</a><a href="account.html">My account</a><a href="index.html#proof">TASKNOVA PROOF</a></div></div><div class="container footer-bottom"><span>© <span id="cert-year"></span> TASKNOVA CERTIFY. PREVIEW.</span><span>LEARNING OPENS OPPORTUNITY <b>✳</b></span><a class="footer-top-link" href="#top">Back to top ↑</a></div></footer>
+
+  <div class="cert-modal-backdrop" id="cert-modal" hidden>
+    <section class="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" aria-describedby="cert-modal-description">
+      <button class="cert-modal-close" type="button" aria-label="Close dialog">×</button>
+      <div class="cert-modal-icon">✳</div><div class="eyebrow">TASKNOVA CERTIFY / PREVIEW</div>
+      <h2 id="cert-modal-title">Certificate checkout is coming.</h2>
+      <p id="cert-modal-description">You have met the learning requirement in this browser preview. The $20 USD checkout and secure certificate issuance system are not connected yet. No payment has been taken and no certificate has been issued.</p>
+      <button class="button button-primary" id="cert-modal-done" type="button">Understood</button>
+    </section>
+  </div>
+  <div class="toast" id="cert-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

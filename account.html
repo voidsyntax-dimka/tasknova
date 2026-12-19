@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Sign in or create your TASKNOVA learner account.">
+  <title>Your TASKNOVA Account</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="account.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script>
+  <script src="supabase-client.js" defer></script>
+  <script src="account.js" defer></script>
+</head>
+<body class="account-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="account-topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">T</span><span>TASK<span class="brand-light">NOVA</span><small>SKILLS CREATE OPPORTUNITIES</small></span></a>
+    <a class="account-back" href="index.html">← Back to TASKNOVA</a>
+  </header>
+  <main class="account-shell" id="main">
+    <section class="account-panel">
+      <div class="eyebrow">TASKNOVA / LEARNER ACCESS</div>
+      <h1>Your learning.<br><span class="gradient-text">Your progress.</span></h1>
+      <p class="account-intro">Create an account to keep your course progress synced across devices, or sign in to continue learning.</p>
+      <div class="account-tabs" role="tablist" aria-label="Account access">
+        <button class="account-tab active" type="button" role="tab" aria-selected="true" data-mode="signup">Create account</button>
+        <button class="account-tab" type="button" role="tab" aria-selected="false" data-mode="login">Sign in</button>
+      </div>
+      <div class="account-status" id="account-status" role="status" aria-live="polite">Checking account service…</div>
+      <form id="signup-form" class="account-form">
+        <label>Display name<input name="displayName" type="text" autocomplete="name" minlength="2" maxlength="60" placeholder="How should we address you?" required></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required></label>
+        <label class="account-check"><input name="acknowledge" type="checkbox" required><span>I have reviewed the service's age and account eligibility rules with a parent or guardian where required.</span></label>
+        <button class="button button-primary account-submit" type="submit">Create my account <span>↗</span></button>
+      </form>
+      <form id="login-form" class="account-form" hidden>
+        <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" minlength="8" placeholder="Your password" required></label>
+        <button class="button button-primary account-submit" type="submit">Sign in <span>↗</span></button>
+      </form>
+      <p class="account-footnote">Your password is handled by Supabase Authentication. Never share it with anyone. Account access stays disabled until a project is configured.</p>
+    </section>
+    <aside class="account-aside">
+      <div class="account-aside-orbit"></div>
+      <div class="account-aside-card"><div class="account-aside-mark">✳</div><div class="eyebrow">TASKNOVA CERTIFY</div><h2>Pick up where<br>you left off.</h2><p>Your lesson progress can follow you from one device to another after secure account sync is configured.</p><div class="account-aside-foot"><span>LEARN</span><span>BUILD</span><span>DEMONSTRATE</span></div></div>
+      <div class="account-aside-note">FREE COURSES · PROGRESS SYNC · LEARN AT YOUR PACE</div>
+    </aside>
+  </main>
+  <footer class="account-footer">© <span id="account-year"></span> TASKNOVA · ACCOUNT PREVIEW</footer>
+</body>
+</html>

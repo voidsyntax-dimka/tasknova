@@ -1,0 +1,32 @@
+TASKNOVA — WHAT IS READY NOW
+============================
+
+READY IN THE PROJECT FILES
+--------------------------
+- Marketplace preview homepage.
+- Six free introductory CERTIFY courses.
+- Lesson completion and beginner assessments.
+- Account creation and sign-in screens connected to Supabase Auth when configured.
+- Learner dashboard.
+- Cloud sync for lesson-completion markers when Supabase is configured.
+- Supabase database schema with owner-only Row Level Security policies.
+
+STILL NEEDS YOUR SUPABASE PROJECT
+---------------------------------
+1. Ask a parent/guardian to manage the Supabase project and business accounts.
+2. Follow SUPABASE-SETUP.md.
+3. Run supabase/schema.sql in the Supabase SQL Editor.
+4. Add the Project URL and publishable key to supabase-config.js.
+5. Deploy the entire folder to your hosting provider.
+6. Test sign-up, email confirmation, sign-in, progress sync and sign-out.
+
+NOT READY FOR PUBLIC TRANSACTIONS
+---------------------------------
+- Marketplace orders, seller onboarding, messaging and payouts.
+- Server-side assessment scoring and certificate eligibility.
+- $20 certificate checkout and refund workflow.
+- Actual certificate issuance and public verification.
+- Accreditation or external recognition.
+
+Do not collect customer payments or advertise paid certificates as available
+until the relevant production services, policies and safeguards are in place.

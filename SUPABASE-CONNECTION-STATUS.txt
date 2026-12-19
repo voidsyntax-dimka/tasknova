@@ -1,0 +1,31 @@
+TASKNOVA SUPABASE CONNECTION STATUS
+==================================
+
+Configured in this package:
+- Supabase Project URL
+- Supabase browser publishable key (sb_publishable_...)
+- Supabase JavaScript client loader
+- Email/password sign-up and sign-in screens
+- Learner dashboard and owner-scoped lesson progress sync
+
+Reported completed by the project owner:
+- Supabase project created
+- supabase/schema.sql executed successfully
+
+Still required before live account testing:
+- Publish the website over HTTPS
+- Set Supabase Authentication Site URL to the public site URL
+- Add the exact /dashboard.html confirmation redirect URL
+- Create and confirm a supervised test account
+- Verify progress appears in the learner dashboard
+
+NOT LIVE / NOT ENABLED:
+- Marketplace orders and messaging
+- Payments of any kind
+- $20 certificate checkout
+- Server-verified assessment results
+- Real certificate issuing or public credential verification
+
+Security:
+The publishable key is public by design. Never add a secret key, service_role
+key, database password, private email credentials or recovery code to this site.

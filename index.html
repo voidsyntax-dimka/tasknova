@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="TASKNOVA connects people with creative digital talent. Discover services, explore portfolios and bring your next idea to life.">
+  <title>TASKNOVA — Skills create opportunities</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="announcement"><span class="announcement-dot"></span> BUILDING A BETTER WAY TO FIND DIGITAL TALENT <a href="#how-it-works">See how it works <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="TASKNOVA home"><span class="brand-mark">T</span><span>TASK<span class="brand-light">NOVA</span><small>SKILLS CREATE OPPORTUNITIES</small></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#explore">Explore services</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#proof">For creators</a>
+        <a href="#challenges">Challenges</a>
+        <a href="certify.html">Free courses</a>
+        <a href="account.html">My account</a>
+      </nav>
+      <div class="nav-actions"><a class="button button-quiet" href="account.html">Log in</a><a class="button button-primary button-small" href="account.html">Create account <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="top">
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-icon">✳</span> THE MARKETPLACE FOR WHAT'S NEXT</div>
+          <h1>Good ideas deserve <span class="gradient-text">great people.</span></h1>
+          <p class="hero-lede">Find creative digital talent, show the world what you can do, and turn the next big idea into real work.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#explore">Explore services <span aria-hidden="true">↗</span></a><button class="button button-outline" data-open-modal="early-access">I'm a creator <span aria-hidden="true">→</span></button></div>
+          <div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span>✦</span><span>◈</span><span>✳</span><span>+</span></div><p><strong>A new space for ambitious creators</strong><br><span>Join the early-access community.</span></p></div>
+        </div>
+        <div class="hero-art" aria-label="Abstract illustration of connected creative workspaces">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-glow"></div>
+          <div class="art-card art-card-main"><div class="art-card-top"><span class="mini-status"><i></i> PROJECT SPACE</span><span class="dots">•••</span></div><div class="art-cube"><span>✳</span></div><div class="art-line wide"></div><div class="art-line medium"></div><div class="art-card-bottom"><span>CREATIVE BRIEF</span><b>01 / 04</b></div></div>
+          <div class="floating-tag tag-top"><span class="tag-icon purple">✦</span><span><b>Ideas in motion</b><small>Make something matter</small></span></div>
+          <div class="floating-tag tag-bottom"><span class="tag-icon mint">↗</span><span><b>Talent, discovered</b><small>Skills meet opportunity</small></span></div>
+          <div class="art-spark spark-one">✦</div><div class="art-spark spark-two">✳</div><div class="art-spark spark-three">·</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>DESIGNED FOR PEOPLE WHO MAKE THINGS HAPPEN</span><div class="hero-bottom-line"></div><span>CREATORS · CUSTOMERS · IDEAS</span></div>
+    </section>
+
+    <section class="trust-strip"><div class="container trust-inner"><span>ONE PLACE TO</span><b>DISCOVER</b><i>✳</i><b>COLLABORATE</b><i>✳</i><b>CREATE</b><i>✳</i><b>GROW</b></div></section>
+
+    <section class="section explore-section" id="explore">
+      <div class="container">
+        <div class="section-heading heading-row"><div><div class="eyebrow">01 / EXPLORE THE POSSIBILITIES</div><h2>Find the talent<br>behind your <span class="gradient-text">next move.</span></h2></div><p class="section-intro">From a first sketch to a full digital launch, discover the creative skills that help ideas move forward.</p></div>
+        <div class="explore-controls"><label class="search-box"><span aria-hidden="true">⌕</span><input id="service-search" type="search" placeholder="Search services, e.g. logo design" autocomplete="off" aria-label="Search services"><kbd>⌘ K</kbd></label><div class="filter-list" role="group" aria-label="Filter services"><button class="filter-chip active" data-filter="all" aria-pressed="true">All services</button><button class="filter-chip" data-filter="design" aria-pressed="false">Design</button><button class="filter-chip" data-filter="web" aria-pressed="false">Web & tech</button><button class="filter-chip" data-filter="video" aria-pressed="false">Video</button><button class="filter-chip" data-filter="writing" aria-pressed="false">Writing</button></div></div>
+        <div class="service-grid" id="service-grid" aria-live="polite">
+          <article class="service-card" data-category="design" data-search="brand identity logo graphic design visual identity brand kit">
+            <div class="service-visual visual-brand"><span class="visual-label">DESIGN STUDIO</span><div class="brand-shapes"><b>O</b><i>✳</i><span>n°</span></div><span class="visual-caption">A BRAND WITH A POINT OF VIEW.</span></div>
+            <div class="service-info"><div class="card-meta"><span>DESIGN</span><span class="sample-label">SAMPLE CATEGORY</span></div><h3>Brand identity & logo design</h3><p>Build a visual identity people remember.</p><button class="text-link" data-service="Brand identity & logo design">Explore this service <span>↗</span></button></div>
+          </article>
+          <article class="service-card" data-category="web" data-search="website development web design landing page ecommerce front end">
+            <div class="service-visual visual-web"><span class="visual-label">DIGITAL BUILD</span><div class="browser-card"><div class="browser-dots">● ● ●</div><div class="browser-window"><b>Make it<br><em>happen.</em></b><span></span><i></i></div></div><span class="visual-caption">BUILT FOR THE NEXT CLICK.</span></div>
+            <div class="service-info"><div class="card-meta"><span>WEB & TECH</span><span class="sample-label">SAMPLE CATEGORY</span></div><h3>Website development</h3><p>Turn your idea into a useful online home.</p><button class="text-link" data-service="Website development">Explore this service <span>↗</span></button></div>
+          </article>
+          <article class="service-card" data-category="video" data-search="video editing motion graphics reels shorts animation content">
+            <div class="service-visual visual-video"><span class="visual-label">MOTION LAB</span><div class="play-shape">▶</div><div class="timeline"><i></i><i></i><i></i><i></i><i></i></div><span class="visual-caption">GIVE YOUR STORY MOMENTUM.</span></div>
+            <div class="service-info"><div class="card-meta"><span>VIDEO</span><span class="sample-label">SAMPLE CATEGORY</span></div><h3>Video editing & motion</h3><p>Make every second of your story count.</p><button class="text-link" data-service="Video editing & motion">Explore this service <span>↗</span></button></div>
+          </article>
+          <article class="service-card" data-category="writing" data-search="writing copywriting content strategy blog email storytelling">
+            <div class="service-visual visual-writing"><span class="visual-label">WORD WORKS</span><div class="paper-card"><b>Words<br>that <i>work.</i></b><span></span><span></span><span></span></div><span class="visual-caption">THE RIGHT WORD CHANGES EVERYTHING.</span></div>
+            <div class="service-info"><div class="card-meta"><span>WRITING</span><span class="sample-label">SAMPLE CATEGORY</span></div><h3>Writing & content strategy</h3><p>Find the words that move people to act.</p><button class="text-link" data-service="Writing & content strategy">Explore this service <span>↗</span></button></div>
+          </article>
+          <article class="service-card" data-category="design" data-search="presentation pitch deck slides powerpoint design">
+            <div class="service-visual visual-deck"><span class="visual-label">PRESENTATION DESIGN</span><div class="deck-stack"><span>THE<br><b>NEXT<br>CHAPTER.</b></span><i>✳</i></div><span class="visual-caption">MAKE THE IDEA IMPOSSIBLE TO MISS.</span></div>
+            <div class="service-info"><div class="card-meta"><span>DESIGN</span><span class="sample-label">SAMPLE CATEGORY</span></div><h3>Presentation & pitch decks</h3><p>Give your next big idea a clear story.</p><button class="text-link" data-service="Presentation & pitch decks">Explore this service <span>↗</span></button></div>
+          </article>
+          <article class="service-card" data-category="web" data-search="automation chatbot no code integrations workflow digital tools">
+            <div class="service-visual visual-automation"><span class="visual-label">SMART SYSTEMS</span><div class="node-map"><b>01</b><i>↔</i><b>02</b><i>↘</i><b>03</b></div><span class="visual-caption">LESS BUSYWORK. MORE POSSIBILITY.</span></div>
+            <div class="service-info"><div class="card-meta"><span>WEB & TECH</span><span class="sample-label">SAMPLE CATEGORY</span></div><h3>Automation & digital workflows</h3><p>Connect your tools and simplify repeat work.</p><button class="text-link" data-service="Automation & digital workflows">Explore this service <span>↗</span></button></div>
+          </article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden><span>✳</span><h3>No matching services yet</h3><p>Try another search or choose a different category.</p><button class="button button-outline" id="reset-filters">Reset filters</button></div>
+        <p class="demo-note"><span>ⓘ</span> These are example service categories for the preview. No sellers or live offers are being represented yet.</p>
+      </div>
+    </section>
+
+    <section class="dark-section how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading dark-heading"><div><div class="eyebrow">02 / SIMPLE BY DESIGN</div><h2>From “what if?”<br>to <span class="gradient-text">let's do this.</span></h2></div><p class="section-intro">A clearer path from finding the right skills to getting a project moving.</p></div>
+        <div class="steps-grid">
+          <article class="step-card"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Discover</h3><p>Explore service categories and creator portfolios that fit your brief.</p><span class="step-arrow">↗</span></article>
+          <article class="step-card"><span class="step-number">02</span><div class="step-icon">◈</div><h3>Connect</h3><p>Share what you need, compare approaches and agree on the details.</p><span class="step-arrow">↗</span></article>
+          <article class="step-card"><span class="step-number">03</span><div class="step-icon">✳</div><h3>Create</h3><p>Work together, review progress and bring the project across the finish line.</p><span class="step-arrow">↗</span></article>
+        </div>
+        <div class="statement-line"><span>BETTER WORK STARTS WITH THE RIGHT CONNECTION.</span><span>✳ TASKNOVA</span></div>
+      </div>
+    </section>
+
+    <section class="section proof-section" id="proof">
+      <div class="container proof-grid">
+        <div class="proof-art"><div class="proof-orbit"></div><div class="proof-profile"><div class="profile-top"><span>CREATOR PROFILE / PREVIEW</span><span>✳</span></div><div class="profile-avatar">N.</div><h3>Your work.<br><span>Your proof.</span></h3><div class="profile-bars"><i></i><i></i><i></i></div><div class="profile-tags"><span>PORTFOLIO</span><span>SKILLS</span><span>PROJECTS</span></div></div><div class="proof-sticker">SHOW<br>YOUR<br>WORK <b>↗</b></div></div>
+        <div class="proof-copy"><div class="eyebrow">03 / FOR THE PEOPLE WHO MAKE</div><h2>Don't just say<br>you're good.<br><span class="gradient-text">Show your work.</span></h2><p class="section-intro">TASKNOVA PROOF is our planned creator profile experience: a place to present real examples, explain your process and build a portfolio that speaks for itself.</p><ul class="check-list"><li><span>✓</span> A portfolio that puts projects first</li><li><span>✓</span> Clear skills and service descriptions</li><li><span>✓</span> A path to verified reviews after real work</li></ul><button class="button button-primary" data-open-modal="early-access">Get creator launch updates <span>↗</span></button></div>
+      </div>
+    </section>
+
+    <section class="challenge-section" id="challenges"><div class="container challenge-inner"><div><div class="eyebrow">04 / A SIGNATURE IDEA</div><h2>Bring a challenge.<br><span class="gradient-text">Meet fresh ideas.</span></h2><p>Our planned TASKNOVA LIVE experience will let customers publish clearly scoped creative briefs and invite creators to respond. Fair rules, clear rewards and transparent selection come first.</p><button class="button button-dark" data-open-modal="early-access">Follow TASKNOVA LIVE <span>↗</span></button></div><div class="challenge-visual"><div class="challenge-orbit"></div><div class="challenge-ticket"><span>THE CREATIVE BRIEF</span><b>ONE IDEA.<br>MANY WAYS<br>TO MAKE IT REAL.</b><i>✳</i><small>PREVIEW / TASKNOVA LIVE</small></div><div class="challenge-bubble">IDEAS<br>WELCOME <span>↗</span></div></div></div></section>
+
+    <section class="certify-promo" id="certify">
+      <div class="container certify-promo-inner">
+        <div class="certify-promo-copy"><div class="eyebrow">05 / LEARN SOMETHING NEW</div><h2>Build your skills.<br><span class="gradient-text">Earn your proof.</span></h2><p>TASKNOVA CERTIFY offers free starter courses in technology, design, marketing and data. Complete the lessons, pass the assessment and become eligible to request a $20 USD Certificate of Completion.</p><div class="certify-promo-points"><span>✓ Free course access</span><span>✓ 80% assessment pass mark</span><span>✓ $20 USD certificate fee after passing</span></div><a class="button button-primary" href="certify.html">Explore free courses <span>↗</span></a></div>
+        <div class="certify-promo-art" aria-label="TASKNOVA CERTIFY certificate preview"><div class="certify-orbit"></div><div class="certify-promo-certificate"><div class="cert-mini-top"><b>TASKNOVA</b><span>✳</span></div><div class="cert-mini-label">CERTIFICATE OF COMPLETION</div><div class="cert-mini-rule"></div><div class="cert-mini-name">LEARN.<br><i>BUILD.</i><br>DEMONSTRATE.</div><div class="cert-mini-footer"><span>ASSESSMENT-BASED</span><span>PREVIEW</span></div><div class="cert-mini-stamp">TN<br>✳</div></div><div class="certify-price-bubble"><b>$20</b><small>USD / CERTIFICATE</small></div></div>
+      </div>
+    </section>
+
+    <section class="section faq-section"><div class="container faq-grid"><div><div class="eyebrow">06 / GOOD QUESTIONS</div><h2>Before we<br><span class="gradient-text">get moving.</span></h2><p class="section-intro">A few things worth knowing about this early preview.</p></div><div class="faq-list">
+      <details><summary>Is TASKNOVA live and accepting orders? <span>+</span></summary><p>Not yet. This is a launch-preview website. Service listings are examples, and account registration, messaging, bookings and payments are not connected.</p></details>
+      <details><summary>Can I join as a creator or customer? <span>+</span></summary><p>We're preparing an early-access process. The buttons on this preview show a notice only; they do not collect or send personal information.</p></details>
+      <details><summary>Will TASKNOVA operate worldwide? <span>+</span></summary><p>That's the long-term goal. Availability, supported countries, currencies and payment methods will be confirmed before transactions open.</p></details>
+      <details><summary>How will creators and customers be protected? <span>+</span></summary><p>Before launch, TASKNOVA needs clear rules, privacy notices, age requirements, a dispute process, secure payments and appropriate verification.</p></details>
+    </div></div></section>
+
+    <section class="final-cta"><div class="container final-cta-inner"><div class="eyebrow">THE NEXT CHAPTER STARTS HERE</div><h2>Make room for<br><span class="gradient-text">what's possible.</span></h2><p>TASKNOVA is being built for people with ideas, skills and the drive to make things happen.</p><button class="button button-primary" data-open-modal="early-access">Get launch updates <span>↗</span></button><div class="cta-decoration">✳</div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark">T</span><span>TASK<span class="brand-light">NOVA</span><small>SKILLS CREATE OPPORTUNITIES</small></span></a><p>A better way to discover talent<br>and move good ideas forward.</p><div class="footer-links"><a href="#explore">Explore</a><a href="#how-it-works">How it works</a><a href="#proof">For creators</a><a href="#challenges">TASKNOVA LIVE</a><a href="certify.html">CERTIFY</a><a href="account.html">My account</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> TASKNOVA. CONCEPT PREVIEW.</span><span>BUILT FOR IDEAS IN MOTION <b>✳</b></span><button class="footer-top-link" id="back-to-top">Back to top ↑</button></div></footer>
+
+  <div class="modal-backdrop" id="site-modal" hidden>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-description">
+      <button class="modal-close" type="button" aria-label="Close dialog">×</button>
+      <div class="modal-symbol">✳</div><div class="eyebrow">TASKNOVA / EARLY PREVIEW</div><h2 id="modal-title">We're getting<br><span class="gradient-text">ready to launch.</span></h2><p id="modal-description">This preview isn't connected to accounts or a mailing list yet. No information has been collected or sent. The next step is to connect a secure sign-up system before inviting the public.</p><button class="button button-primary modal-done" type="button">Got it</button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>My TASKNOVA Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="account.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="supabase-config.js" defer></script>
+  <script src="supabase-client.js" defer></script>
+  <script src="dashboard.js" defer></script>
+</head>
+<body class="dashboard-body">
+  <header class="account-topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">T</span><span>TASK<span class="brand-light">NOVA</span><small>SKILLS CREATE OPPORTUNITIES</small></span></a>
+    <div class="dash-top-actions"><a class="account-back" href="certify.html">Browse courses</a><button class="button button-outline button-small" id="signout-button" type="button">Sign out</button></div>
+  </header>
+  <main class="dashboard-shell">
+    <div class="eyebrow">TASKNOVA / PERSONAL SPACE</div>
+    <h1>Welcome back,<br><span class="gradient-text" id="learner-name">Learner.</span></h1>
+    <p class="dashboard-lede" id="dashboard-status" role="status" aria-live="polite">Loading your learning dashboard…</p>
+    <section class="dash-summary-grid">
+      <article><span>COURSES IN PROGRESS</span><b id="dash-active-count">—</b></article>
+      <article><span>LESSONS COMPLETED</span><b id="dash-lesson-count">—</b></article>
+      <article><span>CERTIFICATES ISSUED</span><b>0</b><small>Credential issuance is not active yet.</small></article>
+    </section>
+    <section class="dash-courses-section">
+      <div class="dash-section-heading"><div><div class="eyebrow">YOUR LEARNING</div><h2>Pick up where<br>you left off.</h2></div><a class="button button-primary" href="certify.html">Explore courses ↗</a></div>
+      <div class="dash-course-list" id="dash-course-list"><div class="dash-empty">Your saved course progress will appear here after you sign in and complete a lesson.</div></div>
+    </section>
+    <p class="dash-note">Course progress syncs through your authenticated account. Assessment pass status and certificate eligibility are not yet verified by the server; do not use local browser results as proof of completion.</p>
+  </main>
+  <footer class="account-footer">© <span id="dash-year"></span> TASKNOVA · LEARNING DASHBOARD</footer>
+</body>
+</html>
